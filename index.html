@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadro Kanban</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Quadro Kanban</h1>
+
+  <main class="kanban">
+    <div class="coluna" data-status="nova">
+      <h2>Nova tarefa (<span id="count-nova">0</span>)</h2>
+      <div class="lista" id="nova">
+        <input type="text" id="inputTarefa" placeholder="Digite uma nova tarefa...">
+        <button id="btnAdicionar">Adicionar</button>
+      </div>
+    </div>
+
+    <div class="coluna" data-status="todo">
+      <h2>A Fazer (<span id="count-todo">0</span>)</h2>
+      <div class="lista" id="todo"></div>
+    </div>
+
+    <div class="coluna" data-status="doing">
+      <h2>Em andamento (<span id="count-doing">0</span>)</h2>
+      <div class="lista" id="doing"></div>
+    </div>
+
+    <div class="coluna" data-status="done">
+      <h2>Concluído (<span id="count-done">0</span>)</h2>
+      <div class="lista" id="done"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
